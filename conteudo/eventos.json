@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "atualizadoEm": "2026-08-18T12:00:00Z",
+  "atualizadoEm": "2026-11-08T02:29:09Z",
   "conteudo": [
     {
       "id": "2026-07-10-apresentacao-da-liga-neuroanatomia",
@@ -50,6 +50,14 @@
         "Iolanda Célia Oliveira da Costa Lobato",
         "Lucas Santos Dias"
       ]
+    },
+    {
+      "id": "2026-11-11-infeccoes-neurologicas-oportunistas-no-paciente-vivendo-com-hiv",
+      "tema": "Infecções neurológicas oportunistas no paciente vivendo com HIV",
+      "subtitulo": "Neuroinfecto: LANNEU e Liga de Infectologia do Amapá (UNIFAP)",
+      "data": "2026-11-11",
+      "hora": "18:30",
+      "responsaveis": []
     },
     {
       "id": "2026-11-12-coma-e-alteracoes-do-nivel-de-consciencia",
