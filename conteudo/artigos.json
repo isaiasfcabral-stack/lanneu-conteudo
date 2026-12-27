@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "atualizadoEm": "2026-08-18T12:00:00Z",
+  "atualizadoEm": "2026-12-27T10:19:54Z",
   "conteudo": [
     {
       "id": "epidemiologico-tendencia-temporal-da-mortalidade-por-avc-em-adultos-jovens-no-br",
@@ -195,7 +195,7 @@
     },
     {
       "id": "relatocaso-encefalite-autoimune-anti-nmda",
-      "titulo": "Encefalite autoimune anti-NMDA",
+      "titulo": "Encefalite autoimune anti-NMDA — relato de caso",
       "categoria": "relatoCaso",
       "revistasSugeridas": [
         "Clinical Case Reports",
@@ -425,7 +425,7 @@
     },
     {
       "id": "revisaosistematica-tenecteplase-versus-alteplase-no-avc",
-      "titulo": "Tenecteplase versus alteplase no AVC",
+      "titulo": "Tenecteplase versus alteplase no AVC — revisão sistemática",
       "categoria": "revisaoSistematica",
       "revistasSugeridas": [
         "Frontiers in Neurology",
@@ -500,7 +500,7 @@
     },
     {
       "id": "revisaosistematica-encefalite-autoimune-anti-nmda",
-      "titulo": "Encefalite autoimune anti-NMDA",
+      "titulo": "Encefalite autoimune anti-NMDA — revisão sistemática",
       "categoria": "revisaoSistematica",
       "revistasSugeridas": [
         "Frontiers in Neurology",
@@ -511,7 +511,7 @@
     },
     {
       "id": "metaanalise-tenecteplase-versus-alteplase",
-      "titulo": "Tenecteplase versus alteplase",
+      "titulo": "Tenecteplase versus alteplase — metanálise",
       "categoria": "metaAnalise",
       "revistasSugeridas": [
         "Neurosurgical Review",
